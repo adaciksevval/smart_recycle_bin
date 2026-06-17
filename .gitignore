@@ -1,0 +1,8 @@
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Projenin çalışma ve log klasörleri (GitHub'a yüklenmemeli)
+.versions/
+watched_folder/
+
